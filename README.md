@@ -1,9 +1,9 @@
-```markdown
 # JIT-CI & Cognitive Pruning: A Tripartite Agentic Architecture for Dynamic Context Injection and Controlled Memory Decay in Character-Driven LLMs
 
-**Authors:** Anonymous  
-**Category:** Artificial Intelligence / Agentic Software Engineering  
-**Status:** Release Candidate (Community Spec v1.0)
+**Author:** Lillian (Liz-Atlas)  
+**Architecture Contributor:** Loras
+**Date:** July 2026  
+**License:** MIT License  
 
 ---
 
